@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import ast; ast.parse(open('partition_text2gql/semantic_parser/intent_ner.py').read()); print('intent_ner OK')
+                ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\ast.py", line 46, in parse
+    return compile(source, filename, mode, flags,
+                   _feature_version=feature_version, optimize=optimize)
+  File "<unknown>", line 16
+    class HeuristicIntentClassifier:
+    ^^^^^
+IndentationError: expected an indented block after class definition on line 15
